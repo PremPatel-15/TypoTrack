@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+  align-items: top;
+  justify-content: center;
+
+  max-width: 600px;
+  height: 200px;
+  margin: 20px auto;
+
+  padding: 10px;
+  background-color: rgba(168, 218, 220, 0.5);
+  border-radius: 10px;
+}
+h3 {
+  text-align: center;
+}

@@ -1,0 +1,20 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  max-width: 600px;
+  margin: 20px auto;
+
+  padding: 10px;
+  background-color: rgba(168, 218, 220, 0.5);
+  border-radius: 10px;
+}
+
+button {
+  margin-left: 1rem;
+}
+input {
+  width: 11rem;
+  margin-left: 1rem;
+}

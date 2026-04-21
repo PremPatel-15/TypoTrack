@@ -1,1 +1,24 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  /* Primary Palette */
+  --color-primary: #457b9d; /* Buttons (Submit, Check, Upload), Links, Active tabs, Important icons*/
+  --color-primary-dark: #1d3557;
+  --color-primary-light: #a8dadc;
+
+  --color-danger: #e63946; /* warning */
+
+  --color-bg: #f1faee; /* background */
+
+  --color-text: #1d3557; /* text */
+}
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+button {
+  color: var(--color-text);
+  background-color: var(--color-primary);
+  border-radius: 0.5rem;
+}

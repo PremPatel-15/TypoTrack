@@ -1,0 +1,11 @@
+<h3>
+  Result for <u>"{{ testservice.fileData() }}"</u>
+</h3>
+
+<div class="container">
+  <div class="mistakes">
+    @for (w of wrongWords(); track $index) {
+      <p>{{ w }}</p>
+    }
+  </div>
+</div>
